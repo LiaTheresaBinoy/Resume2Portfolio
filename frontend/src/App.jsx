@@ -503,12 +503,7 @@ function App() {
 
       </main>
 
-      {/* FOOTER */}
-      <footer className="footer">
-        <p>
-          Built with <span>♥</span> using AI · Resume2Portfolio
-        </p>
-      </footer>
+     
 
     </div>
   );

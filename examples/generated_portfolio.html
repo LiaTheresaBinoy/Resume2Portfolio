@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lia Theresa Binoy | Portfolio</title>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--text:#f8fafc;--accent:#38bdf8;--accent2:#818cf8;--muted:#94a3b8;}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:ui-sans-serif,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+.container{max-width:900px;margin:0 auto;padding:0 20px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* Background particles */
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden}
+.dot{position:absolute;border-radius:50%;background:var(--accent);opacity:.15;filter:blur(40px);animation:float 10s infinite alternate}
+@keyframes float{to{transform:translate(100px,100px) scale(1.2)}}
+
+/* Hero */
+.hero{min-height:85vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 20px}
+.hero h1{font-size:clamp(2rem,5vw,3.5rem);font-weight:800;letter-spacing:-1px;margin-bottom:8px;line-height:1.1}
+.hero .tag{font-size:1.1rem;color:var(--muted);margin-bottom:20px}
+.hero .drop{display:inline-block;animation:drop 2s ease-in-out infinite}
+@keyframes drop{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.socials{display:flex;gap:16px;margin-top:22px}
+.socials a{width:40px;height:40px;border-radius:50%;background:var(--card);display:grid;place-items:center;color:var(--text);font-size:1.2rem;transition:transform .2s,color .2s}
+.socials a:hover{transform:translateY(-3px);color:var(--accent)}
+
+/* Sections */
+section{padding:70px 0}
+h2{font-size:1.6rem;margin-bottom:24px;display:flex;align-items:center;gap:10px}
+h2::after{content:'';flex:1;height:1px;background:#334155}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{justify-content:center}
+.section-title h2::after{display:none}
+
+/* Cards */
+.grid{display:grid;gap:20px}
+.card{background:var(--card);border:1px solid #334155;border-radius:16px;padding:22px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 10px 30px rgba(56,189,248,.15)}
+.card h3{font-size:1.15rem;margin-bottom:8px;color:var(--accent)}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:10px}
+.card ul{list-style:disc inside;margin-left:0}
+.card ul li{color:var(--muted);font-size:.92rem;margin-bottom:5px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tag{font-size:.75rem;padding:4px 10px;border-radius:999px;background:#0f172a;color:var(--accent2);border:1px solid #334155}
+
+/* Timeline */
+.timeline{position:relative;padding-left:24px}
+.timeline::before{content:'';position:absolute;left:6px;top:0;bottom:0;width:2px;background:#334155}
+.item{position:relative;margin-bottom:26px;padding-left:20px}
+.item::before{content:'';position:absolute;left:-18px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.item h4{font-size:1rem;margin-bottom:4px}
+.item .meta{font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.item p{font-size:.92rem;color:var(--muted)}
+
+/* Skills */
+.skill-group{margin-bottom:24px}
+.skill-group h4{font-size:.9rem;color:var(--accent2);margin-bottom:8px;text-transform:uppercase;letter-spacing:.5px}
+.skill-group p{font-size:.92rem;color:var(--muted)}
+
+/* Footer */
+footer{padding:40px 0;text-align:center;border-top:1px solid #334155;color:var(--muted);font-size:.9rem}
+
+/* Mobile */
+@media(max-width:600px){.hero{padding:60px 16px}section{padding:50px 0}}
+</style>
+</head>
+<body>
+
+<div class="bg">
+<div class="dot" style="top:10%;left:10%;width:300px;height:300px;"></div>
+<div class="dot" style="bottom:15%;right:15%;width:400px;height:400px;background:var(--accent2);animation-delay:-2s;"></div>
+<div class="dot" style="top:40%;left:60%;width:250px;height:250px;animation-delay:-4s;"></div>
+</div>
+
+<div class="container">
+
+<header class="hero">
+<h1>Lia Theresa Binoy<span class="drop">.</span></h1>
+<div class="tag">B.Tech Computer Science &amp; Engineering Student &bull; National Institute of Technology Calicut</div>
+<p style="max-width:600px;margin:0 auto 24px;color:var(--muted);font-size:1rem;">Building AI-powered applications, exploring reinforcement learning, and creating systems that turn resumes into portfolios.</p>
+<div class="socials">
+<a href="mailto:[your email]" title="Email">&#9993;</a>
+<a href="https://github.com/[your GitHub]" target="_blank" rel="noopener" title="GitHub">&#x1F517;</a>
+<a href="https://linkedin.com/in/[your LinkedIn]" target="_blank" rel="noopener" title="LinkedIn">&#x1F4CD;</a>
+<a href="tel:[your phone number]" title="Phone">&#x260E;</a>
+</div>
+</header>
+
+<section id="education">
+<div class="section-title"><h2>Education</h2></div>
+<div class="grid">
+<div class="card">
+<h3>National Institute of Technology Calicut</h3>
+<p style="color:var(--accent);font-size:.9rem;margin-bottom:8px;">B.Tech – Computer Science and Engineering</p>
+<p style="color:var(--muted);font-size:.9rem;">2025 – Present</p>
+<ul>
+<li>Currently pursuing B.Tech in Computer Science and Engineering.</li>
+<li>Coursework includes Data Structures and Algorithms, Computer Organization, Digital Logic, Discrete Mathematics, and Complex Analysis.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="section-title"><h2>Technical Skills</h2></div>
+<div class="grid">
+<div class="card skill-group">
+<h4>Programming Languages</h4>
+<p>C, Python, Java, MIPS Assembly</p>
+</div>
+<div class="card skill-group">
+<h4>Web Technologies</h4>
+<p>HTML, CSS, JavaScript, React, FastAPI</p>
+</div>
+<div class="card skill-group">
+<h4>AI / Machine Learning</h4>
+<p>Q-Learning, Reinforcement Learning, LLM-based applications</p>
+</div>
+<div class="card skill-group">
+<h4>Tools &amp; Platforms</h4>
+<p>Git, GitHub, VS Code, Quartus, ModelSim, MARS</p>
+</div>
+<div class="card skill-group">
+<h4>Computer Science</h4>
+<p>Data Structures and Algorithms, Graph Algorithms, Object-Oriented Programming, Computer Organization</p>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="section-title"><h2>Projects</h2></div>
+<div class="grid">
+<div class="card">
+<h3>Q-Learning Maze Solver</h3>
+<p style="color:var(--accent2);font-size:.85rem;margin-bottom:8px;">Python | Reinforcement Learning</p>
+<ul>
+<li>Developed a maze-solving agent using the Q-Learning reinforcement learning algorithm.</li>
+<li>Implemented state-action Q-values and updated them using the Q-Learning update rule.</li>
+<li>Used rewards and penalties to train the agent to learn a path toward the goal.</li>
+<li>Added visualization of the maze and agent movement using Python and Matplotlib.</li>
+<li>Experimented with different reward settings to observe their effect on learning.</li>
+</ul>
+</div>
+<div class="card">
+<h3>Resume2Portfolio – AI-Powered Portfolio Website Builder</h3>
+<p style="color:var(--accent2);font-size:.85rem;margin-bottom:8px;">Python | FastAPI | React | PyMuPDF | LLM</p>
+<ul>
+<li>Building a web application that converts a user's resume into a personalized portfolio website.</li>
+<li>Implementing PDF resume upload and text extraction using PyMuPDF.</li>
+<li>Developing a FastAPI backend to process uploaded resumes.</li>
+<li>Integrating an LLM to generate personalized HTML and CSS from extracted resume information.</li>
+<li>Planning an AI assistant that can modify the generated portfolio based on natural-language instructions.</li>
+<li>Using a React frontend for resume upload, code editing, and live portfolio preview.</li>
+</ul>
+</div>
+<div class="card">
+<h3>Graph Algorithms in C</h3>
+<p style="color:var(--accent2);font-size:.85rem;margin-bottom:8px;">C | Data Structures and Algorithms</p>
+<ul>
+<li>Implemented graph representations using adjacency lists.</li>
+<li>Worked with BFS and DFS graph traversal algorithms.</li>
+<li>Implemented visited-state tracking and graph traversal using queues and stacks.</li>
+<li>Practiced graph algorithms including shortest-path and traversal techniques.</li>
+<li>Focused on memory management, pointers, structures, and dynamic data structures in C.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="academic">
+<div class="section-title"><h2>Academic &amp; Technical Work</h2></div>
+<div class="grid">
+<div class="card">
+<h3>MIPS Assembly Programming</h3>
+<ul>
+<li>Developed basic MIPS programs using the MARS simulator.</li>
+<li>Worked with registers, stack frames, function calls, jal, and jr $ra.</li>
+<li>Studied recursive function implementation in MIPS and the use of the stack for preserving register values.</li>
+</ul>
+</div>
+<div class="card">
+<h3>Digital Logic &amp; Verilog</h3>
+<ul>
+<li>Designed and simulated digital logic circuits using Verilog.</li>
+<li>Worked with multiplexers, decoders, adders, finite-state machines, and sequence detectors.</li>
+<li>Implemented FSM-based designs and practiced simulation using Quartus and ModelSim.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="coursework">
+<div class="section-title"><h2>Relevant Coursework</h2></div>
+<div class="card" style="padding:24px">
+<p style="color:var(--muted);font-size:.95rem;">Data Structures and Algorithms, Computer Organization, Digital Logic Design, Discrete Mathematics, Programming in C, Object-Oriented Programming, Computer Architecture, Mathematical Foundations for Computer Science</p>
+</div>
+</section>
+
+<section id="interests">
+<div class="section-title"><h2>Areas of Interest</h2></div>
+<div class="card" style="padding:24px">
+<div class="tags">
+<span class="tag">Artificial Intelligence and Machine Learning</span>
+<span class="tag">Reinforcement Learning</span>
+<span class="tag">AI-powered Applications</span>
+<span class="tag">Web Technologies</span>
+<span class="tag">Algorithms and Data Structures</span>
+<span class="tag">Computer Architecture</span>
+<span class="tag">Intelligent Software Systems</span>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<div class="section-title"><h2>Technical Experience</h2></div>
+<div class="timeline">
+<div class="item">
+<h4>Programming in C</h4>
+<div class="meta">Data structures, dynamic memory, graph algorithms</div>
+<p>Developed programs involving linked lists, trees, graphs, stacks, and queues. Practiced dynamic memory allocation and pointer-based data structures. Implemented graph algorithms using adjacency-list representations. Focused on algorithmic problem solving and complexity analysis.</p>
+</div>
+<div class="item">
+<h4>Python Development</h4>
+<div class="meta">Machine learning, visualization, FastAPI, LLM APIs</div>
+<p>Built machine learning and visualization projects using Python. Worked with NumPy and Matplotlib for numerical computation and visualization. Developed a reinforcement learning project using Q-Learning. Currently developing an AI-powered web application using FastAPI and LLM APIs.</p>
+</div>
+</div>
+</section>
+
+<section id="problem-solving">
+<div class="section-title"><h2>Problem Solving</h2></div>
+<div class="card">
+<ul>
+<li>Practicing algorithmic problem solving using graph traversal and other fundamental data structures.</li>
+<li>Comfortable working through algorithm implementation, debugging, and complexity analysis.</li>
+<li>Interested in applying algorithms and AI techniques to practical applications.</li>
+</ul>
+</div>
+</section>
+
+<section id="current-goal">
+<div class="section-title"><h2>Current Project Goal</h2></div>
+<div class="card">
+<h3 style="margin-bottom:12px;">AI-Powered Resume-to-Portfolio System</h3>
+<p style="color:var(--muted);font-size:.92rem;margin-bottom:14px;">The current project aims to create an end-to-end application that allows users to upload a resume and automatically generate a personalized portfolio website.</p>
+<div style="display:flex;flex-direction:column;gap:6px;align-items:flex-start;color:var(--muted);font-size:.9rem;">
+<span>Resume PDF</span>
+<span style="margin-left:8px;color:var(--accent2);">↓</span>
+<span style="margin-left:16px;">PDF text extraction</span>
+<span style="margin-left:24px;color:var(--accent2);">↓</span>
+<span style="margin-left:32px;">Resume information processing</span>
+<span style="margin-left:24px;color:var(--accent2);">↓</span>
+<span style="margin-left:40px;">LLM-generated portfolio</span>
+<span style="margin-left:24px;color:var(--accent2);">↓</span>
+<span style="margin-left:48px;">HTML/CSS website</span>
+<span style="margin-left:24px;color:var(--accent2);">↓</span>
+<span style="margin-left:56px;">Interactive AI-based modifications</span>
+</div>
+<p style="color:var(--muted);font-size:.92rem;margin-top:14px;">The system is being developed using React, FastAPI, Python, PyMuPDF, and an LLM API.</p>
+</div>
+</section>
+
+<section id="additional">
+<div class="section-title"><h2>Additional Skills</h2></div>
+<div class="card">
+<ul>
+<li>Debugging and troubleshooting</li>
+<li>Technical documentation</li>
+<li>Learning new programming frameworks</li>
+<li>Understanding algorithms through implementation</li>
+<li>Basic version control and GitHub workflow</li>
+</ul>
+</div>
+</section>
+
+<section id="github">
+<div class="section-title"><h2>GitHub Projects</h2></div>
+<div class="card">
+<p style="color:var(--muted);font-size:.92rem;margin-bottom:12px;">GitHub: <a href="https://github.com/[your GitHub]" target="_blank" rel="noopener">https://github.com/[your GitHub]</a></p>
+<p style="color:var(--muted);font-size:.92rem;">Projects to showcase:</p>
+<ol style="margin-left:18px;color:var(--muted);font-size:.92rem;">
+<li>Q-Learning Maze Solver</li>
+<li>Resume2Portfolio – AI Portfolio Generator</li>
+<li>Graph Algorithms in C</li>
+<li>Digital Logic / Verilog Projects</li>
+<li>MIPS Assembly Programs</li>
+</ol>
+</div>
+</section>
+
+<footer>
+<p>Lia Theresa Binoy &bull; Kerala, India &bull; References available upon request.</p>
+</footer>
+
+</div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+a.addEventListener('click',e=>{e.preventDefault();document.querySelector(a.getAttribute('href'))?.scrollIntoView({behavior:'smooth'})})
+})
+</script>
+</body>
+</html>
