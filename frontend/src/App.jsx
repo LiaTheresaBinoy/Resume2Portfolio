@@ -3,6 +3,9 @@ import { useRef, useState } from "react";
 import Editor from "@monaco-editor/react";
 import "./App.css";
 
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL || "http://localhost:8000";
+
 function App() {
   const [file, setFile] = useState(null);
   const [portfolio, setPortfolio] = useState("");
@@ -62,7 +65,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://localhost:8000/generate",
+        `${API_BASE_URL}/generate`,
         {
           method: "POST",
           body: formData,
@@ -108,7 +111,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://localhost:8000/modify",
+        `${API_BASE_URL}/modify`,
         {
           method: "POST",
           headers: {
