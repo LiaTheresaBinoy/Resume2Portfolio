@@ -120,6 +120,7 @@ async def generate_html(prompt: str, max_tokens: int) -> str:
 
 
 @app.get("/")
+@app.head("/")
 def home():
     return {"message": "Resume2Portfolio backend is running!"}
 
